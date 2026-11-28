@@ -1,0 +1,20 @@
+# build outputs
+build/
+android/build/
+android/.gradle/
+.gradle/
+local.properties
+*.apk
+*.exe
+*.ico
+# keystores / signing
+*.jks
+*.keystore
+keystore.properties
+# IDE / OS
+.idea/
+.vs/
+*.iml
+.vscode/
+Thumbs.db
+.DS_Store
